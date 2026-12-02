@@ -133,3 +133,5 @@ O Python interpreta o JSON, identifica o tipo de questão e extrai as respostas 
 Foram utilizadas capturas de tela do terminal para demonstrar o funcionamento do projeto. Não foi produzido um vídeo de execução para evitar a exposição da plataforma educacional utilizada durante o desenvolvimento e possíveis problemas relacionados às suas políticas de uso e privacidade.
 
 As imagens foram selecionadas para apresentar as etapas técnicas da aplicação sem revelar informações da plataforma ou dados pessoais.
+
+Escopo da versão pública: esta versão disponibiliza os módulos de análise de imagens, integração com a API Gemini e processamento de respostas JSON. A automação específica de navegação utilizada no protótipo original não está incluída. Para testar a aplicação, o usuário fornece uma imagem local e configura sua própria chave de API.
