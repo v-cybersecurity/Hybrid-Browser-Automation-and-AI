@@ -1,0 +1,12 @@
+﻿# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Temporary screenshots
+debug_questao_*.png
